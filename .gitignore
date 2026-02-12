@@ -205,3 +205,10 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Project-specific debug files
+debug_*.py
+debug_*.html
+script_*.js
+booking_page.html
+analyze_*.py
